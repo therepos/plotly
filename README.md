@@ -13,7 +13,7 @@ For learning purposes only.
 ```
 plotly
 ├── github/workflows                
-│   └── deploy.yml             
+│   └── ci-deploy.yml          
 └── docs
     ├── index.html             
     └── riskdata.csv             
